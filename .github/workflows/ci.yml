@@ -20,3 +20,5 @@ jobs:
         run: npm run -s lint
       - name: CSV -> report demo
         run: npm run -s example:csv-report
+      - name: PDF -> JSON demo
+        run: npm run -s example:pdf-json

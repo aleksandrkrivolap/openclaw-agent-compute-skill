@@ -1,0 +1,26 @@
+{
+  "invoice_id": "INV-1042",
+  "date": "2026-11-14",
+  "vendor": "Example Compute Co (Demo)",
+  "items": [
+    {
+      "description": "GPU minutes",
+      "quantity": 120,
+      "unit_price_usd": "0.50",
+      "line_total_usd": "60.00"
+    },
+    {
+      "description": "Artifact storage",
+      "quantity": 10,
+      "unit_price_usd": "1.25",
+      "line_total_usd": "12.50"
+    },
+    {
+      "description": "Report export",
+      "quantity": 1,
+      "unit_price_usd": "7.50",
+      "line_total_usd": "7.50"
+    }
+  ],
+  "total_usd": "80.00"
+}
