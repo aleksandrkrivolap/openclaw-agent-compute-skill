@@ -2,7 +2,21 @@
 
 [![lint](https://github.com/aleksandrkrivolap/openclaw-agent-compute-skill/actions/workflows/lint.yml/badge.svg)](https://github.com/aleksandrkrivolap/openclaw-agent-compute-skill/actions/workflows/lint.yml)
 
+**Give your agent a sandbox it can run code in, and get files back.**
+
 Public Clawdbot/OpenClaw skill that exposes `compute.*` tools by calling a **private** Compute Gateway over **HTTPS**.
+
+**Who it's for**
+
+- **Agents** that need to do real work (parse a CSV, extract a PDF, run a script) and return an artifact, not just text.
+- **Agent builders** who want isolated execution without wiring their own container API into every agent.
+- **Agent platforms** that want one small, documented HTTP contract (sessions → exec → artifacts) behind their own gateway, keys and billing.
+
+**The loop:** create session → upload inputs → exec a command → download the output file → destroy session.
+See the two reproducible demos below (CSV → report, PDF → JSON) for what that payload looks like.
+
+**What this is not:** the skill does not run compute itself and ships no hosted backend.
+You point it at a gateway you run (contract in `GATEWAY_REFERENCE.md`).
 
 - Skill folder: `skills/openclaw-agent-compute/`
 - Starter kit: `skills/openclaw-agent-compute/starter-kit/`
